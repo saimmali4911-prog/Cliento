@@ -19,7 +19,6 @@ export default function Pricing() {
           <div className="grid" data-stagger>
             <div className="card zi" style={{ '--pc': 'var(--c1)' }}>
               <span className="n">STARTER</span>
-              <h3>Starter</h3>
               <p>Ideal for startups building their initial prospect pipeline and outreach.</p>
               <ul>
                 <li>Better Lead List</li>
@@ -29,7 +28,6 @@ export default function Pricing() {
             </div>
             <div className="card zi" style={{ '--pc': 'var(--c2)' }}>
               <span className="n">GROWTH</span>
-              <h3>Growth</h3>
               <p>For startups ready to launch and manage active outbound campaigns.</p>
               <ul>
                 <li>Better Lead List</li>
@@ -40,7 +38,6 @@ export default function Pricing() {
             </div>
             <div className="card zi" style={{ '--pc': 'var(--c3)' }}>
               <span className="n">SCALE</span>
-              <h3>Scale</h3>
               <p>End-to-end customer acquisition from lead sourcing to closing deals.</p>
               <ul>
                 <li>Better Lead List</li>
