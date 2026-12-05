@@ -386,6 +386,28 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--c4);box-sha
   border-color: var(--c4);
 }
 
+/* ---- Pricing Cards Typography ---- */
+.pricing-card .n {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  display: block;
+  margin-bottom: 10px;
+}
+.pricing-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+.pricing-card ul {
+  font-size: 16px;
+  line-height: 1.85;
+  color: var(--tx);
+}
+.pricing-card li {
+  margin-bottom: 4px;
+}
+
 /* ---- Mobile Scroll Hint for Flowchart ---- */
 .mobile-scroll-hint {
   display: none;

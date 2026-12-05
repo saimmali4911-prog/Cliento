@@ -17,7 +17,7 @@ export default function Pricing() {
       <section>
         <div className="w">
           <div className="grid" data-stagger>
-            <div className="card zi" style={{ '--pc': 'var(--c1)' }}>
+            <div className="card pricing-card zi" style={{ '--pc': 'var(--c1)' }}>
               <span className="n">STARTER</span>
               <p>Ideal for startups building their initial prospect pipeline and outreach.</p>
               <ul>
@@ -26,7 +26,7 @@ export default function Pricing() {
               </ul>
               <Link className="btn" style={{ marginTop: 18 }} to="/contact">Get Started</Link>
             </div>
-            <div className="card zi" style={{ '--pc': 'var(--c2)' }}>
+            <div className="card pricing-card zi" style={{ '--pc': 'var(--c2)' }}>
               <span className="n">GROWTH</span>
               <p>For startups ready to launch and manage active outbound campaigns.</p>
               <ul>
@@ -36,7 +36,7 @@ export default function Pricing() {
               </ul>
               <Link className="btn" style={{ marginTop: 18 }} to="/contact">Get Started</Link>
             </div>
-            <div className="card zi" style={{ '--pc': 'var(--c3)' }}>
+            <div className="card pricing-card zi" style={{ '--pc': 'var(--c3)' }}>
               <span className="n">SCALE</span>
               <p>End-to-end customer acquisition from lead sourcing to closing deals.</p>
               <ul>
