@@ -7,9 +7,13 @@
     "install:client": "npm --prefix client install",
     "install:all": "npm --prefix server install && npm --prefix client install",
     "build": "npm --prefix client run build",
+    "vercel-build": "npm --prefix client install && npm --prefix client run build",
     "start": "node server/index.js",
     "dev": "npm --prefix client run dev",
     "dev:server": "node server/index.js",
     "dev:client": "npm --prefix client run dev"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.3"
   }
 }

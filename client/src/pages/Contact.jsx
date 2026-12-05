@@ -49,13 +49,7 @@ export default function Contact() {
         setStatusMsg(data.error || 'Failed to submit. Please try again.');
       }
     } catch (err) {
-      // Local fallback
-      try {
-        const local = JSON.parse(localStorage.getItem('leads') || '[]');
-        local.push({ ...formData, at: Date.now() });
-        localStorage.setItem('leads', JSON.stringify(local));
-      } catch (x) {}
-      setStatusMsg('Thanks! Your message was saved.');
+      setStatusMsg('Unable to reach the server. Please make sure you are on http://localhost:3000 and the server is running.');
     } finally {
       setSubmitting(false);
     }
