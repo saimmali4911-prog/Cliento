@@ -17,7 +17,7 @@ export default function Privacy() {
         <div className="w">
           <div className="prose">
             <h3>1. Introduction</h3>
-            <p>At Cliento, we value your privacy and are committed to protecting your personal and business information. This Privacy Policy explains how we collect, use, store, and protect information when you use our website and services.</p>
+            <p>At Clientoy, we value your privacy and are committed to protecting your personal and business information. This Privacy Policy explains how we collect, use, store, and protect information when you use our website and services.</p>
 
             <h3>2. Information We Collect</h3>
             <p>We may collect personal and business information, including names, email addresses, phone numbers, company details, and other information you voluntarily provide. We may also collect basic website usage data to improve our services and user experience.</p>

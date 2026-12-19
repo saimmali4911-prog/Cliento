@@ -23,7 +23,7 @@ export default function Navbar() {
     <nav className={scrolled ? 's' : ''}>
       <div className="w">
         <Link className="logo" to="/">
-          <img src="/logo.png" alt="Cliento" width="140" height="35" />
+          <img src="/logo.png" alt="Clientoy" width="140" height="35" />
         </Link>
         <ul className={mobileOpen ? 'open' : ''}>
           <li><NavLink to="/" end className={({ isActive }) => (isActive ? 'on' : '')}>Home</NavLink></li>

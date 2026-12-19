@@ -18,7 +18,7 @@ export default function About() {
         <div className="w">
           <h2 className="rl">Our <b>story</b></h2>
           <p className="wr">
-            Cliento was founded with a simple vision: to make business growth easier for startups. We recognized that finding the right customers, building connections, and converting leads into sales can be challenging. That's why we bring the entire customer acquisition journey under one roof, from lead generation and personalized email outreach to targeted campaigns and deal closing. Our mission is to help startups grow smarter, connect better, and turn opportunities into lasting business success.
+            Clientoy was founded with a simple vision: to make business growth easier for startups. We recognized that finding the right customers, building connections, and converting leads into sales can be challenging. That's why we bring the entire customer acquisition journey under one roof, from lead generation and personalized email outreach to targeted campaigns and deal closing. Our mission is to help startups grow smarter, connect better, and turn opportunities into lasting business success.
           </p>
         </div>
       </section>
@@ -54,7 +54,7 @@ export default function About() {
       <section className="alt">
         <div className="w">
           <h2 className="rl">Meet our <b>Founder & CEO</b></h2>
-          <p className="sub">The vision and leadership driving Cliento forward.</p>
+          <p className="sub">The vision and leadership driving Clientoy forward.</p>
 
           <div className="founder-card rl">
             <div className="founder-media">

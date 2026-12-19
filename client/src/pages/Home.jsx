@@ -131,7 +131,7 @@ export default function Home() {
             </b>
           </h1>
           <p>
-            From identifying potential customers to closing the deal, Cliento helps startups turn opportunities into revenue.
+            From identifying potential customers to closing the deal, Clientoy helps startups turn opportunities into revenue.
           </p>
           <a className="btn" href="#roadmap">Start the roadmap</a>{' '}
           <a className="btn o" href="#contact">Book a walkthrough</a>
@@ -156,10 +156,10 @@ export default function Home() {
         </div>
       </div>
 
-      {/* Why Cliento with word-by-word scroll reveal */}
+      {/* Why Clientoy with word-by-word scroll reveal */}
       <section className="alt">
         <div className="w">
-          <h2 className="rl">Why <b>Cliento</b></h2>
+          <h2 className="rl">Why <b>Clientoy</b></h2>
           <p className="wr">
             We empower startups to accelerate growth through strategic lead generation, personalized email outreach, targeted campaigns, and deal closing. We streamline customer acquisition, build meaningful connections, and turn prospects into customers allowing you to focus on growing your business while we drive results.
           </p>

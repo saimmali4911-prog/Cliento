@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="w">
         <div className="fcols">
           <div>
-            <b>Cliento</b>
+            <b>Clientoy</b>
             <p>We turn cold prospects into signed clients with a disciplined ten-step acquisition road-map.</p>
           </div>
           <div>
@@ -28,7 +28,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="fbot">
-          <span>© {new Date().getFullYear()} Cliento. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} Clientoy. All rights reserved.</span>
           <span><a href="mailto:cliento366@gmail.com">cliento366@gmail.com</a> · <a href="tel:+923200209383">+92 320 0209383</a></span>
         </div>
       </div>

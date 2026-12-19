@@ -83,7 +83,7 @@ async function sendLeadEmail(lead) {
   const servicesText = lead.services && lead.services.length > 0 ? lead.services.join(', ') : lead.service;
 
   const textBody = [
-    `New lead received from Cliento (${lead.source})`,
+    `New lead received from Clientoy (${lead.source})`,
     `------------------------------------------`,
     `Name: ${lead.name}`,
     `Email: ${lead.email}`,
@@ -112,10 +112,10 @@ async function sendLeadEmail(lead) {
 
   try {
     await transporter.sendMail({
-      from: `"Cliento Website" <${fromUser}>`,
+      from: `"Clientoy Website" <${fromUser}>`,
       to: RECIPIENT_EMAIL,
       replyTo: lead.email,
-      subject: `New Cliento Lead: ${lead.name} (${lead.source})`,
+      subject: `New Clientoy Lead: ${lead.name} (${lead.source})`,
       text: textBody,
       html: htmlBody
     });

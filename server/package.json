@@ -1,7 +1,7 @@
 {
-  "name": "cliento-server",
+  "name": "clientoy-server",
   "version": "1.0.0",
-  "description": "Node.js Express backend for Cliento",
+  "description": "Node.js Express backend for Clientoy",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"

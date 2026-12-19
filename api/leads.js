@@ -77,7 +77,7 @@ module.exports = async (req, res) => {
       });
 
   const textBody = [
-    `New lead received from Cliento (${cleanSource})`,
+    `New lead received from Clientoy (${cleanSource})`,
     `------------------------------------------`,
     `Name: ${cleanName}`,
     `Email: ${cleanEmail}`,
@@ -106,10 +106,10 @@ module.exports = async (req, res) => {
 
   try {
     await transporter.sendMail({
-      from: `"Cliento Website" <${user}>`,
+      from: `"Clientoy Website" <${user}>`,
       to: RECIPIENT_EMAIL,
       replyTo: cleanEmail,
-      subject: `New Cliento Lead: ${cleanName} (${cleanSource})`,
+      subject: `New Clientoy Lead: ${cleanName} (${cleanSource})`,
       text: textBody,
       html: htmlBody
     });

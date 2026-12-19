@@ -18,35 +18,35 @@ export default function FAQ() {
         <div className="w">
           <div className="prose">
             <details className="rv" open>
-              <summary>1. What is Cliento?</summary>
-              <p>Cliento is a business focused on understanding clients' priorities and providing the right solutions to support their business growth.</p>
+              <summary>1. What is Clientoy?</summary>
+              <p>Clientoy is a business focused on understanding clients' priorities and providing the right solutions to support their business growth.</p>
             </details>
             <details className="rv">
-              <summary>2. What services does Cliento provide?</summary>
-              <p>Cliento focuses on business development, client solutions, identifying opportunities, and building valuable business connections.</p>
+              <summary>2. What services does Clientoy provide?</summary>
+              <p>Clientoy focuses on business development, client solutions, identifying opportunities, and building valuable business connections.</p>
             </details>
             <details className="rv">
-              <summary>3. What is the mission of Cliento?</summary>
+              <summary>3. What is the mission of Clientoy?</summary>
               <p>Our mission is to understand our clients' priorities and provide the right solutions that drive business growth, create value, and deliver measurable results.</p>
             </details>
             <details className="rv">
-              <summary>4. Who can work with Cliento?</summary>
+              <summary>4. Who can work with Clientoy?</summary>
               <p>Startups, small businesses, growing companies, and established organizations.</p>
             </details>
             <details className="rv">
-              <summary>5. Why should clients choose Cliento?</summary>
+              <summary>5. Why should clients choose Clientoy?</summary>
               <p>Because we prioritize client needs, focus on quality solutions, and build long-term relationships.</p>
             </details>
             <details className="rv">
-              <summary>6. Does Cliento support startups?</summary>
+              <summary>6. Does Clientoy support startups?</summary>
               <p>Yes, we aim to help startups identify opportunities and develop strategies for business growth.</p>
             </details>
             <details className="rv">
-              <summary>7. How does Cliento create value?</summary>
+              <summary>7. How does Clientoy create value?</summary>
               <p>By understanding business challenges and providing practical solutions.</p>
             </details>
             <details className="rv">
-              <summary>8. Does Cliento believe in long-term partnerships?</summary>
+              <summary>8. Does Clientoy believe in long-term partnerships?</summary>
               <p>Yes, we believe in trust, transparency, and long-term business relationships.</p>
             </details>
           </div>

@@ -60,7 +60,7 @@ export default function Services() {
           <div className="cta rv">
             <h2>Ready to <b>get started</b>?</h2>
             <p className="sub" style={{ margin: '0 auto 20px' }}>
-              Let Cliento handle your customer acquisition while you focus on building your product.
+              Let Clientoy handle your customer acquisition while you focus on building your product.
             </p>
             <Link className="btn" to="/contact">Book a Walkthrough</Link>
           </div>

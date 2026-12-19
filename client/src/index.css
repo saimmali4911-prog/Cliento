@@ -137,7 +137,7 @@ summary{cursor:pointer;font-weight:600}details p{color:var(--mu);margin:10px 0 0
 .fcols a{display:block;color:var(--mu);margin:6px 0}.fcols a:hover{color:var(--tx)}.fcols b{color:var(--tx)}
 footer .w{display:block}.fbot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid var(--bd);padding-top:18px}
 
-/* ---- Cliento logo theme ---- */
+/* ---- Clientoy logo theme ---- */
 .logo img{height:36px;width:auto;display:block}
 nav.s .logo img{height:30px}
 .funnel div{color:#04110a;background:var(--grad)}

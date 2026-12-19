@@ -26,7 +26,7 @@ export default function ProcessFlowchart() {
     <div className="process-flow-container">
       <div className="process-flow-header">
         <span className="n">END-TO-END METHODOLOGY</span>
-        <h3>CLIENTO (Connect Client-to-Client): Sales &amp; Lead Generation Process</h3>
+        <h3>CLIENTOY (Connect Client-to-Client): Sales &amp; Lead Generation Process</h3>
         <p className="sub" style={{ margin: '0 auto 18px', maxWidth: 700 }}>
           Hover or tap any step in the flowchart to view operational details of our acquisition engine.
         </p>
